@@ -3,8 +3,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: 'Página no encontrada | PromoGimmicks',
-  description: 'La página que buscas no existe o fue retirada. Explora el catálogo de artículos promocionales de PromoGimmicks.',
+  title: 'Página no encontrada | Promocionales J&J',
+  description: 'La página que buscas no existe o fue retirada. Explora el catálogo de artículos promocionales de Promocionales J&J.',
   robots: { index: false, follow: true },
 };
 

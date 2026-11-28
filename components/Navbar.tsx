@@ -151,7 +151,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-full gap-4">
 
             {/* Logo */}
-            <Link href="/" className="flex-shrink-0" aria-label="PromoGimmicks - Inicio">
+            <Link href="/" className="flex-shrink-0" aria-label="Promocionales J&J - Inicio">
               <Logo variant={logoVariant} />
             </Link>
 

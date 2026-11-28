@@ -506,7 +506,7 @@ def main():
             f, ensure_ascii=False, indent=2,
         )
 
-    lines = ['# Auditoría GSC — promogimmicks.com', '']
+    lines = [f'# Auditoría GSC — {SITE_HOST}', '']
     lines.append(f'Total de URLs auditadas: {len(all_records)}')
     lines.append(f'URLs que requieren decisión humana: {len(human_review)}')
     lines.append('')

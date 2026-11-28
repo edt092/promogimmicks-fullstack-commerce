@@ -1,14 +1,14 @@
-# PromoGimmicks — Promotional Products E-commerce Platform
+# Promocionales J&J — Promotional Products E-commerce Platform
 
 > Full-stack marketing website for a promotional products company in Ecuador. Built with Next.js 14, automated product scraping, and a strong SEO foundation.
 
-**Live site:** [promogimmicks.com](https://promogimmicks.com)
+**Live site:** [promocionalesjj.com](https://www.promocionalesjj.com)
 
 ---
 
 ## Overview
 
-PromoGimmicks is a production e-commerce platform that showcases 1,000+ customizable promotional products for Ecuadorian businesses. The project combines a modern React frontend with an automated Python scraping pipeline that keeps the product catalog up to date daily without any manual work.
+Promocionales J&J is a production e-commerce platform that showcases 1,000+ customizable promotional products for Ecuadorian businesses. The project combines a modern React frontend with an automated Python scraping pipeline that keeps the product catalog up to date daily without any manual work.
 
 Key business outcomes delivered:
 - Daily automated catalog updates via GitHub Actions (zero manual intervention)

@@ -27,17 +27,17 @@ const productCountBySlug = productsData.reduce<Record<string, number>>((acc, p) 
 }, {});
 
 export const metadata = {
-  title: 'Productos Promocionales por Categoría | PromoGimmicks Ecuador',
+  title: 'Productos Promocionales por Categoría | Promocionales J&J Ecuador',
   description: `Explora ${categoriesData.length} categorías de productos promocionales: tecnología, drinkware, escritura, textil y más. Personalización con tu logo en Ecuador.`,
   alternates: {
     canonical: `${SITE_URL}/productos/`,
   },
   openGraph: {
-    title: 'Productos Promocionales por Categoría | PromoGimmicks Ecuador',
+    title: 'Productos Promocionales por Categoría | Promocionales J&J Ecuador',
     description: 'Explora todo nuestro catálogo de productos promocionales organizados por categoría.',
     type: 'website',
     url: `${SITE_URL}/productos/`,
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
   },
 };

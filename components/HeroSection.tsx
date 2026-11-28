@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import Image from 'next/image';
+import { Logo } from './Logo';
 import Link from 'next/link';
 import { whatsappUrl as waLink } from '@/lib/site';
 
@@ -240,14 +240,7 @@ export default function HeroSection() {
           ref={brandRef}
           className="col-span-4 md:col-span-8 lg:col-start-5 lg:col-span-3 flex items-center justify-start lg:justify-center mt-6 lg:mt-0"
         >
-          <Image
-            src="/img/brand/promogimmicks-logo.png"
-            alt="Promogimmicks"
-            width={340}
-            height={87}
-            priority
-            className="w-[clamp(220px,24vw,340px)] h-auto opacity-95"
-          />
+          <Logo variant="dark" markSize={72} priority className="opacity-95" />
         </div>
 
         <h1

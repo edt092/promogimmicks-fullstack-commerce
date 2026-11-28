@@ -66,7 +66,8 @@ CATEGORY_RULES = [
 GENERIC = ['articulos promocionales', 'promocionales', 'articulos publicitarios', 'productos personalizados',
            'material publicitario', 'regalos corporativos', 'merchandising', 'productos promocionales',
            'regalos empresariales', 'proveedor de merchandising', 'publicidad']
-BRAND = ['gimmick', 'promogimmicks']
+# Incluye la marca anterior para clasificar consultas históricas de GSC.
+BRAND = ['promocionales jj', 'promocionales j&j', 'jj promocionales', 'gimmick', 'promogimmicks']
 
 
 def classify(query):

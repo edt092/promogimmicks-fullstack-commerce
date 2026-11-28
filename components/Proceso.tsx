@@ -309,7 +309,7 @@ export default function Proceso() {
                       href={WHATSAPP_QUOTE_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="Cotizar artículos promocionales con PromoGimmicks"
+                      aria-label="Cotizar artículos promocionales con Promocionales J&J"
                       className="process-step__cta group relative w-fit min-h-[3.75rem] mt-12 lg:mt-16 px-7 overflow-hidden inline-flex items-center justify-center gap-6 rounded-full border border-navy-900 bg-navy-900 text-white font-semibold transition-[color,border-color,transform] duration-500 hover:scale-[1.015] hover:border-sky-400 hover:text-navy-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy-900 focus-visible:outline-offset-4"
                       style={{ fontSize: 'clamp(0.88rem, 1vw, 1rem)' }}
                     >

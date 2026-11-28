@@ -1,5 +1,5 @@
 """
-PromoGimmicks — Migración a Neon Postgres
+Promocionales J&J — Migración a Neon Postgres
 Asigna SKU único a cada producto, genera título/descripción/keywords SEO
 nuevos vía la API de Claude (modelo económico), y carga todo a Neon.
 Idempotente: si un producto ya existe con contenido generado por IA, se
@@ -95,14 +95,14 @@ def build_prompt(batch):
         }
         for p in batch
     ]
-    return f"""Eres un copywriter especializado en SEO y conversión para e-commerce de productos promocionales B2B en Ecuador y Colombia (marca: PromoGimmicks).
+    return f"""Eres un copywriter especializado en SEO y conversión para e-commerce de productos promocionales B2B en Ecuador y Colombia (marca: Promocionales J&J).
 
 Para cada producto de la siguiente lista, genera contenido ORIGINAL (no copies descripciones genéricas, cada una debe ser distinta y específica al producto):
 
 {json.dumps(items, ensure_ascii=False, indent=2)}
 
 Para cada producto devuelve:
-- "seo_title": título SEO (máx. 60 caracteres), formato "{{Nombre}} Personalizado con Logo | PromoGimmicks"
+- "seo_title": título SEO (máx. 60 caracteres), formato "{{Nombre}} Personalizado con Logo | Promocionales J&J"
 - "descripcion_corta": 1-2 frases persuasivas y específicas del producto, mencionando personalización con logo corporativo, orientadas a conversión (sin genérico tipo "cotiza este producto")
 - "seo_description": meta descripción SEO (máx. 155 caracteres), incluye llamada a la acción y menciona Ecuador y Colombia
 - "seo_keywords": 6 a 10 palabras clave separadas por coma, mezclando intención transaccional ("comprar", "personalizado", "con logo") e informacional, relevantes al producto y categoría
@@ -133,7 +133,7 @@ def call_claude(batch):
 
 def main():
     print("=" * 60)
-    print("PromoGimmicks -> Neon Postgres migration")
+    print("Promocionales J&J -> Neon Postgres migration")
     print("=" * 60)
 
     with open(PRODUCTS_FILE, encoding='utf-8') as f:

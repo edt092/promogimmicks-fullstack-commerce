@@ -111,7 +111,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Marca */}
           <div className="lg:col-span-1">
-            <Link href="/" className="inline-block mb-5" aria-label="PromoGimmicks - Inicio">
+            <Link href="/" className="inline-block mb-5" aria-label="Promocionales J&J - Inicio">
               <Logo markSize={48} />
             </Link>
             <div className="flex items-center gap-2 mb-4">
@@ -122,15 +122,6 @@ export default function Footer() {
               Productos promocionales y merchandising personalizado para empresas.
             </p>
             <div className="flex gap-3">
-              <a
-                href="https://www.facebook.com/promogimmickscl/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook de PromoGimmicks"
-                className="w-10 h-10 bg-white/10 hover:bg-brand rounded-lg flex items-center justify-center transition-colors"
-              >
-                <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5"><path d="M22 12a10 10 0 1 0-11.5 9.87v-6.98H7.9V12h2.6V9.8c0-2.57 1.53-4 3.87-4 1.12 0 2.3.2 2.3.2v2.5h-1.3c-1.28 0-1.68.8-1.68 1.62V12h2.86l-.46 2.89h-2.4v6.98A10 10 0 0 0 22 12Z"/></svg>
-              </a>
               <a
                 href={waLink()}
                 target="_blank"
@@ -192,8 +183,8 @@ export default function Footer() {
               <a href="tel:+593998594123" className="flex items-center gap-2 text-slate-400 hover:text-sky-400 transition-colors">
                 <Phone size={14} className="text-sky-400 flex-shrink-0" /> +593 99 859 4123
               </a>
-              <a href="mailto:info@promogimmicks.com" className="flex items-center gap-2 text-slate-400 hover:text-sky-400 transition-colors">
-                <Mail size={14} className="text-sky-400 flex-shrink-0" /> info@promogimmicks.com
+              <a href="mailto:info@promocionalesjj.com" className="flex items-center gap-2 text-slate-400 hover:text-sky-400 transition-colors">
+                <Mail size={14} className="text-sky-400 flex-shrink-0" /> info@promocionalesjj.com
               </a>
               <p className="flex items-start gap-2 text-slate-400">
                 <MapPin size={14} className="text-sky-400 flex-shrink-0 mt-0.5" /> Av. Las Palmas, 63, Ecuador
@@ -215,7 +206,7 @@ export default function Footer() {
         <div className="border-t border-white/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-400 text-sm text-center md:text-left">
-              &copy; {currentYear} PromoGimmicks. Todos los derechos reservados.
+              &copy; {currentYear} Promocionales J&J. Todos los derechos reservados.
             </p>
             <p className="text-slate-400 text-sm text-center md:text-right">
               Desarrollado por:{' '}

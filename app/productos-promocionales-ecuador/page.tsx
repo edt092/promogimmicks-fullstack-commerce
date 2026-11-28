@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'es_EC',
     url: `${SITE_URL}/productos-promocionales-ecuador/`,
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
   },
   alternates: {
     canonical: `${SITE_URL}/productos-promocionales-ecuador/`,

@@ -1,5 +1,5 @@
 """
-PromoGimmicks — Image Downloader
+Promocionales J&J — Image Downloader
 Downloads missing product images from imagen_original_url into public/img/productos/.
 
 Run:  python scripts/download-images.py
@@ -48,7 +48,7 @@ def download_image(url: str, dest: Path, retries: int = MAX_RETRIES) -> bool:
 
 def main():
     print("=" * 60)
-    print("PromoGimmicks — Image Downloader")
+    print("Promocionales J&J — Image Downloader")
     print("=" * 60)
 
     with open(PRODUCTS_FILE, encoding='utf-8') as f:

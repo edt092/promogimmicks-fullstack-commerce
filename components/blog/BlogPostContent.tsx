@@ -340,7 +340,7 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
             </p>
 
             <p>
-              <strong>PromoGimmicks</strong> se destaca como uno de los proveedores líderes en Ecuador, ofreciendo más de 199 productos promocionales personalizables, desde artículos de escritura hasta tecnología, con entrega en todo el país.
+              <strong>Promocionales J&J</strong> se destaca como uno de los proveedores líderes en Ecuador, ofreciendo más de 199 productos promocionales personalizables, desde artículos de escritura hasta tecnología, con entrega en todo el país.
             </p>
           </section>
 

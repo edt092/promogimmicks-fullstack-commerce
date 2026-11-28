@@ -1,4 +1,4 @@
--- PromoGimmicks — Esquema Neon Postgres
+-- Promocionales J&J — Esquema Neon Postgres
 -- Fuente de verdad del catálogo: categorías + productos con SKU único y contenido SEO enriquecido por IA.
 
 CREATE TABLE IF NOT EXISTS categories (

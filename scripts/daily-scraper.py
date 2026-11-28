@@ -1,5 +1,5 @@
 """
-PromoGimmicks — Daily Product Scraper
+Promocionales J&J — Daily Product Scraper
 Scrapes catalogospromocionales.com using categories from data/categories.json,
 merges new products into data/products.json (dedup by imagen_original_url).
 
@@ -124,7 +124,7 @@ def get_category_context(cat_id):
 
 
 def build_product(raw_name, img_original_url, cat_id, cat_name):
-    """Build a product dict in the promogimmicks format."""
+    """Build a product dict in the site product format."""
     clean_name  = title_case(clean_product_name(raw_name))
     name_slug   = slugify(clean_name)
     prod_id     = extract_prod_id(img_original_url)
@@ -141,7 +141,7 @@ def build_product(raw_name, img_original_url, cat_id, cat_name):
 
     # Five richer template variants using category-specific attributes
     desc_templates = [
-        f"{clean_name} personalizado con tu logo: {attr}. Ideal para {uso}. Cotiza con PromoGimmicks en Ecuador.",
+        f"{clean_name} personalizado con tu logo: {attr}. Ideal para {uso}. Cotiza con Promocionales J&J en Ecuador.",
         f"Imprime tu marca en este {name_lower} ({attr}). Perfecto para {uso}. Envíos a todo Ecuador.",
         f"Destaca en ferias y eventos con el {name_lower} personalizado. {attr.capitalize()}, orientado a {uso}.",
         f"El {name_lower} es un artículo promocional {attr} muy buscado por {uso}. Personalízalo con tu logo.",
@@ -149,14 +149,14 @@ def build_product(raw_name, img_original_url, cat_id, cat_name):
     ]
     descripcion = desc_templates[idx]
 
-    seo_title = f"{clean_name} Personalizado con Logo | PromoGimmicks"
+    seo_title = f"{clean_name} Personalizado con Logo | Promocionales J&J"
     # Sin promesas de mínimos ni de cobertura fuera de Ecuador (ver reports/seo-implementation-log.md).
     seo_desc  = f"{descripcion} Cotiza por WhatsApp para empresas en todo Ecuador."
     seo_kw = (
         f"{name_lower}, {name_lower} personalizado, {name_lower} con logo, "
         f"{name_lower} ecuador, {cat_id} personalizado, "
         f"regalo corporativo ecuador, merchandising quito, productos promocionales guayaquil, "
-        f"artículos publicitarios ecuador, promogimmicks"
+        f"artículos publicitarios ecuador, promocionales j&j"
     )
 
     return {
@@ -334,7 +334,7 @@ def merge_products(existing, new_products, force_category=False):
 
 def main():
     print("=" * 60)
-    print("PromoGimmicks — Daily Scraper")
+    print("Promocionales J&J — Daily Scraper")
     print("=" * 60)
 
     with open(PRODUCTS_FILE, encoding='utf-8') as f:

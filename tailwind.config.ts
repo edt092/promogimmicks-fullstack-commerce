@@ -10,7 +10,7 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        // Paleta oficial PromoGimmicks
+        // Paleta oficial Promocionales J&J
         navy: {
           DEFAULT: '#0A1A2F',
           50:  '#EEF2F7',

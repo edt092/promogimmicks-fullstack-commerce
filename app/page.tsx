@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: absoluteUrl('/'),
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
-    title: 'Artículos Promocionales en Ecuador | PromoGimmicks',
+    title: 'Artículos Promocionales en Ecuador | Promocionales J&J',
     description: 'Catálogo de artículos promocionales personalizados con tu logo para empresas en Ecuador. Cotiza por WhatsApp.',
   },
 };

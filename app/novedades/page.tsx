@@ -6,17 +6,17 @@ import { newestProducts } from '@/lib/catalog';
 
 
 export const metadata = {
-  title: 'Novedades - Últimos Productos Promocionales | PromoGimmicks',
+  title: 'Novedades - Últimos Productos Promocionales | Promocionales J&J',
   description: 'Descubre los productos promocionales más nuevos de nuestro catálogo. Artículos recién incorporados, personalizables con tu logo, para empresas en Ecuador.',
   alternates: {
     canonical: `${SITE_URL}/novedades/`,
   },
   openGraph: {
-    title: 'Novedades - Últimos Productos Promocionales | PromoGimmicks',
+    title: 'Novedades - Últimos Productos Promocionales | Promocionales J&J',
     description: 'Los artículos promocionales más recientes de nuestro catálogo, listos para personalizar con tu marca.',
     type: 'website',
     url: `${SITE_URL}/novedades/`,
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
   },
 };

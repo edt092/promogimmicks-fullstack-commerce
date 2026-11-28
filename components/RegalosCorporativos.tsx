@@ -179,7 +179,7 @@ export default function RegalosCorporativos() {
           className="hidden lg:block absolute z-10 m-0 text-white/[46%] text-[0.68rem] font-semibold tracking-[0.12em] uppercase"
           style={{ right: 'clamp(1.5rem, 3vw, 3rem)', bottom: 'clamp(1.5rem, 3vw, 3rem)', writingMode: 'vertical-rl' }}
         >
-          PromoGimmicks · Corporate Gifting
+          Promocionales J&J · Corporate Gifting
         </p>
       </div>
     </section>

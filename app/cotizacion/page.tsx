@@ -7,7 +7,7 @@ import { absoluteUrl } from '@/lib/site';
 
 // Página de utilidad (borrador personal en el navegador): no indexable y fuera del sitemap.
 export const metadata: Metadata = {
-  title: 'Tu cotización | PromoGimmicks',
+  title: 'Tu cotización | Promocionales J&J',
   description: 'Reúne varios productos y envía una sola solicitud de cotización por WhatsApp o correo.',
   alternates: { canonical: absoluteUrl('/cotizacion/') },
   robots: { index: false, follow: true },

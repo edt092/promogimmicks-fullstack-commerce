@@ -1,5 +1,5 @@
 """
-PromoGimmicks — Crea las categorías Vasos, Termos y Tomatodos/Botilitos
+Promocionales J&J — Crea las categorías Vasos, Termos y Tomatodos/Botilitos
 Personalizados (hoy dispersos en Precio Bomba / Hogar / Bar y Vino / EcoNature /
 Mugs / Deportes), re-categoriza los productos que correspondan y regenera su
 contenido SEO vía Claude para reflejar la nueva categoría.
@@ -124,14 +124,14 @@ def build_prompt(batch):
         {'id': p['id'], 'nombre': p['nombre'], 'categoria_nueva': p['categoria']}
         for p in batch
     ]
-    return f"""Eres un copywriter especializado en SEO y conversión para e-commerce de productos promocionales B2B en Ecuador y Colombia (marca: PromoGimmicks).
+    return f"""Eres un copywriter especializado en SEO y conversión para e-commerce de productos promocionales B2B en Ecuador y Colombia (marca: Promocionales J&J).
 
 Estos productos acaban de ser re-categorizados a una categoría más específica. Genera contenido SEO NUEVO y 100% ORIGINAL para cada uno, que refleje su categoría actualizada (no reutilices frases genéricas de fichas de proveedor ni texto que podría aparecer igual en un sitio hermano del mismo catálogo):
 
 {json.dumps(items, ensure_ascii=False, indent=2)}
 
 Para cada producto devuelve:
-- "seo_title": título SEO (máx. 60 caracteres), formato "{{Nombre}} Personalizado con Logo | PromoGimmicks"
+- "seo_title": título SEO (máx. 60 caracteres), formato "{{Nombre}} Personalizado con Logo | Promocionales J&J"
 - "descripcion_corta": 1-2 frases persuasivas y específicas del producto, mencionando personalización con logo corporativo, orientadas a conversión
 - "seo_description": meta descripción SEO (máx. 155 caracteres), incluye llamada a la acción y menciona Ecuador y Colombia
 - "seo_keywords": 6 a 10 palabras clave separadas por coma, mezclando intención transaccional ("comprar", "personalizado", "con logo") e informacional, relevantes al producto y a su nueva categoría
@@ -162,7 +162,7 @@ def call_claude(batch):
 
 def main():
     print("=" * 60)
-    print("PromoGimmicks -> nuevas categorías Vasos/Termos/Tomatodos")
+    print("Promocionales J&J -> nuevas categorías Vasos/Termos/Tomatodos")
     print("=" * 60)
 
     with open(PRODUCTS_FILE, encoding='utf-8') as f:

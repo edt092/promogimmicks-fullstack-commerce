@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
   // El seo_title almacenado ya incluye la marca; no se añaden sufijos ("| Ecuador")
   // ni frases de envío a la descripción (duplicaban marca/país y alargaban el snippet).
-  const title = product.seo_title || `${product.nombre} Personalizado con Logo | PromoGimmicks`;
+  const title = product.seo_title || `${product.nombre} Personalizado con Logo | Promocionales J&J`;
   const description = product.seo_description || product.descripcion_corta;
 
   return {
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description,
       type: 'website',
       url,
-      siteName: 'PromoGimmicks',
+      siteName: 'Promocionales J&J',
       locale: 'es_EC',
       // Sin width/height: las dimensiones reales de cada imagen no están registradas.
       images: [{ url: absoluteImageUrl, alt: product.nombre }],
@@ -68,7 +68,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
   // Product "quote-first": identidad, SKU, imagen, descripción y categoría.
   // Sin Offer: no hay precio ni disponibilidad públicos verificados (un Offer sin
   // price es inválido y "InStock" fijo no está respaldado). Sin brand: los modelos
-  // son de proveedores, PromoGimmicks no es el fabricante.
+  // son de proveedores, Promocionales J&J no es el fabricante.
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",

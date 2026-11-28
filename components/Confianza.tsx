@@ -187,7 +187,7 @@ export default function Confianza({ totalProducts: TOTAL_PRODUCTS, totalCategori
         >
           <header>
             <h3 id="business-data-title" className="m-0 h3-card">
-              Información de PromoGimmicks
+              Información de Promocionales J&J
             </h3>
           </header>
 
@@ -199,7 +199,7 @@ export default function Confianza({ totalProducts: TOTAL_PRODUCTS, totalCategori
               </div>
               <div className="grid gap-x-6 gap-y-1 py-[1.15rem] border-t border-navy-900/[16%]" style={{ gridTemplateColumns: 'minmax(8rem, 0.75fr) 1.25fr' }}>
                 <dt className="text-navy-900/[64%] text-[0.68rem] font-semibold tracking-[0.1em] uppercase">Correo electrónico</dt>
-                <dd className="m-0 text-sm"><a href="mailto:info@promogimmicks.com" className="hover:text-brand transition-colors">info@promogimmicks.com</a></dd>
+                <dd className="m-0 text-sm"><a href="mailto:info@promocionalesjj.com" className="hover:text-brand transition-colors">info@promocionalesjj.com</a></dd>
               </div>
               <div className="grid gap-x-6 gap-y-1 py-[1.15rem] border-t border-navy-900/[16%]" style={{ gridTemplateColumns: 'minmax(8rem, 0.75fr) 1.25fr' }}>
                 <dt className="text-navy-900/[64%] text-[0.68rem] font-semibold tracking-[0.1em] uppercase">Dirección</dt>

@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Send, Facebook, CheckCircle2 } from 'lucide-react';
+import { Send, CheckCircle2 } from 'lucide-react';
 import { whatsappUrl as waLink } from '@/lib/site';
 
 export default function ContactSection() {
@@ -219,18 +219,9 @@ export default function ContactSection() {
           >
             <div className="mb-8">
               <h3 className="text-2xl font-bold text-navy mb-6">
-                Síguenos en Redes Sociales
+                Escríbenos por WhatsApp
               </h3>
               <div className="flex gap-4">
-                <a
-                  href="https://www.facebook.com/promogimmickscl/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center text-white hover:bg-blue-700 hover:scale-110 transition-all duration-300 shadow-lg"
-                  aria-label="Facebook de PromoGimmicks"
-                >
-                  <Facebook size={28} />
-                </a>
                 <a
                   href={waLink()}
                   target="_blank"
