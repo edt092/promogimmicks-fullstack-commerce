@@ -99,10 +99,5 @@
 # productos de esa categoría se repartieron entre oficina/ecologia/articulos-escritura/
 # precio-bomba sin un reemplazo 1:1 claro (ver reports/gsc_audit_report.md).
 
-# Blog trailing-slash canonicalization
-/blog  {SITE_URL}/blog/  301
-
-# /contacto/ existe como página propia desde 2026-10 (app/contacto/page.tsx): solo se
-# normaliza la barra final. (Antes: 410, cuando la página no existía.)
-/contacto  {SITE_URL}/contacto/  301
-/nosotros  {SITE_URL}/nosotros/  301
+# /blog, /contacto y /nosotros (solo normalización de barra final) viven en STATIC_TOP_LEVEL
+# de scripts/generate_redirects.py: deben ir DESPUÉS de las reglas de host (ver bloque 6 allí).

@@ -104,13 +104,8 @@
 # productos de esa categoría se repartieron entre oficina/ecologia/articulos-escritura/
 # precio-bomba sin un reemplazo 1:1 claro (ver reports/gsc_audit_report.md).
 
-# Blog trailing-slash canonicalization
-/blog  https://www.promocionalesjj.com/blog/  301
-
-# /contacto/ existe como página propia desde 2026-10 (app/contacto/page.tsx): solo se
-# normaliza la barra final. (Antes: 410, cuando la página no existía.)
-/contacto  https://www.promocionalesjj.com/contacto/  301
-/nosotros  https://www.promocionalesjj.com/nosotros/  301
+# /blog, /contacto y /nosotros (solo normalización de barra final) viven en STATIC_TOP_LEVEL
+# de scripts/generate_redirects.py: deben ir DESPUÉS de las reglas de host (ver bloque 6 allí).
 
 # ===== 2. Facetas de categoría por query string (DAFA/DWAD) =====
 /tienda/  categoria=Deportes%20y%20Recreaci%C3%B3n  https://www.promocionalesjj.com/tienda/categoria/deportes/  301
@@ -2157,14 +2152,7 @@
 /tienda/ventura-stylus-2  /404.html  410
 /tienda/ventura-stylus-2/  /404.html  410
 
-# ===== 5. Trailing-slash genérico (fallback) =====
-/tienda  https://www.promocionalesjj.com/tienda/  301
-/novedades  https://www.promocionalesjj.com/novedades/  301
-/productos  https://www.promocionalesjj.com/productos/  301
-/promociones  https://www.promocionalesjj.com/promociones/  301
-/productos-promocionales-ecuador  https://www.promocionalesjj.com/productos-promocionales-ecuador/  301
-
-# ===== 6. Host / protocolo canónico (red de seguridad final) =====
+# ===== 5. Host / protocolo canónico y dominio anterior (forzado) =====
 https://promocionalesjj.com/*  https://www.promocionalesjj.com/:splat  301!
 http://promocionalesjj.com/*  https://www.promocionalesjj.com/:splat  301!
 http://www.promocionalesjj.com/*  https://www.promocionalesjj.com/:splat  301!
@@ -2172,4 +2160,14 @@ https://www.promogimmicks.com/*  https://www.promocionalesjj.com/:splat  301!
 http://www.promogimmicks.com/*  https://www.promocionalesjj.com/:splat  301!
 https://promogimmicks.com/*  https://www.promocionalesjj.com/:splat  301!
 http://promogimmicks.com/*  https://www.promocionalesjj.com/:splat  301!
+
+# ===== 6. Trailing-slash de páginas existentes (después del host: ver docstring) =====
+/tienda  https://www.promocionalesjj.com/tienda/  301
+/novedades  https://www.promocionalesjj.com/novedades/  301
+/productos  https://www.promocionalesjj.com/productos/  301
+/promociones  https://www.promocionalesjj.com/promociones/  301
+/productos-promocionales-ecuador  https://www.promocionalesjj.com/productos-promocionales-ecuador/  301
+/blog  https://www.promocionalesjj.com/blog/  301
+/contacto  https://www.promocionalesjj.com/contacto/  301
+/nosotros  https://www.promocionalesjj.com/nosotros/  301
 
