@@ -12,8 +12,14 @@ Orden del archivo final (primera regla que matchea gana, Netlify procesa de arri
   2. redirects de query string (facetas) (rutas exactas + condición de query)
   3. redirects de categorías históricas   (con y sin slash, destino absoluto)
   4. redirects de productos históricos    (con y sin slash, destino absoluto; 410 si no hay reemplazo)
-  5. trailing-slash genérico              (patrones dinámicos + páginas estáticas, destino absoluto)
-  6. host/protocolo (www, http)           (absoluto + force, red de seguridad final)
+  5. host/protocolo y dominio anterior   (absoluto + force)
+  6. trailing-slash de páginas existentes (destino absoluto)
+
+El bloque de host va ANTES del de barra final: Netlify ignora la barra final al comparar,
+así que "/nosotros" también matchea "/nosotros/"; como esa página existe y la regla no es
+forzada, Netlify sirve el archivo y deja de evaluar reglas. Si el bloque de host fuera
+después, las páginas de primer nivel del dominio anterior (promogimmicks.com) responderían
+200 en vez de 301 (incidente 2026-11-30).
 
 Los bloques 1-4 usan siempre una URL de destino ABSOLUTA (SITE_URL de site.config.json),
 de modo que cualquier combinación de entrada (www + slug viejo, sin slash + slug viejo, etc.)
@@ -62,7 +68,8 @@ def load_blog_posts():
 
 GEO_CIUDADES = {'quito', 'guayaquil', 'cuenca', 'manta'}
 
-STATIC_TOP_LEVEL = ['/tienda', '/novedades', '/productos', '/promociones', '/productos-promocionales-ecuador']
+STATIC_TOP_LEVEL = ['/tienda', '/novedades', '/productos', '/promociones', '/productos-promocionales-ecuador',
+                    '/blog', '/contacto', '/nosotros']
 
 
 def main():
@@ -213,11 +220,11 @@ def main():
         *product_301_lines,
         *product_410_lines,
         '',
-        '# ===== 5. Trailing-slash genérico (fallback) =====',
-        *trailing_slash_lines,
-        '',
-        '# ===== 6. Host / protocolo canónico (red de seguridad final) =====',
+        '# ===== 5. Host / protocolo canónico y dominio anterior (forzado) =====',
         *host_lines,
+        '',
+        '# ===== 6. Trailing-slash de páginas existentes (después del host: ver docstring) =====',
+        *trailing_slash_lines,
         '',
     ]
 
