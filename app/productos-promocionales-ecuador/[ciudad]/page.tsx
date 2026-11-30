@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'website',
       locale: 'es_EC',
       url: `${SITE_URL}/productos-promocionales-ecuador/${ciudad.slug}/`,
-      siteName: 'PromoGimmicks',
+      siteName: 'Promocionales J&J',
     },
     alternates: {
       canonical: `${SITE_URL}/productos-promocionales-ecuador/${ciudad.slug}/`,

@@ -189,7 +189,7 @@ export default function PropuestaValor() {
         </div>
 
         <div
-          aria-label="Beneficios de trabajar con PromoGimmicks"
+          aria-label="Beneficios de trabajar con Promocionales J&J"
           className="lg:col-start-7 lg:col-span-6 col-span-4 md:col-span-8 grid grid-cols-1 lg:grid-cols-12 gap-y-28 lg:gap-y-[16vh] pt-16 lg:pt-[14vh] pb-8 lg:pb-24"
         >
           {BENEFITS.map((b, i) => (

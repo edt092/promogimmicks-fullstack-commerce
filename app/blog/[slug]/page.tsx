@@ -65,7 +65,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const url = absoluteUrl(`/blog/${post.slug}/`);
   const image = post.imagen_destacada.startsWith('http') ? post.imagen_destacada : absoluteUrl(post.imagen_destacada);
   const modified = (post as { fecha_actualizacion?: string }).fecha_actualizacion || post.fecha_publicacion;
-  // Autor visible en la página: "PromoGimmicks" (marca) -> Organization. Fechas reales del registro.
+  // Autor visible en la página: "Promocionales J&J" (marca) -> Organization. Fechas reales del registro.
   const postSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -75,7 +75,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     "image": image,
     "datePublished": post.fecha_publicacion,
     "dateModified": modified,
-    "author": post.autor === 'PromoGimmicks'
+    "author": post.autor === 'Promocionales J&J'
       ? { "@id": ORGANIZATION_ID }
       : { "@type": "Person", "name": post.autor },
     "publisher": { "@id": ORGANIZATION_ID },

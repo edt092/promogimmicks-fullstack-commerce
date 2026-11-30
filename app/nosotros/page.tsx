@@ -10,15 +10,15 @@ import { ecuador } from '@/data/geo-data';
 // año de inicio, equipo, clientes y casos quedan pendientes de confirmación del negocio
 // (reports/seo-business-inputs.md); no se inventan.
 export const metadata: Metadata = {
-  title: 'Sobre PromoGimmicks | Artículos promocionales para empresas en Ecuador',
-  description: 'PromoGimmicks ofrece un catálogo de artículos promocionales personalizables con el logo de tu empresa y cotización por WhatsApp para pedidos en Ecuador.',
+  title: 'Sobre Promocionales J&J | Artículos promocionales para empresas en Ecuador',
+  description: 'Promocionales J&J ofrece un catálogo de artículos promocionales personalizables con el logo de tu empresa y cotización por WhatsApp para pedidos en Ecuador.',
   alternates: { canonical: absoluteUrl('/nosotros/') },
   openGraph: {
     type: 'website',
     url: absoluteUrl('/nosotros/'),
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
-    title: 'Sobre PromoGimmicks',
+    title: 'Sobre Promocionales J&J',
     description: 'Catálogo de artículos promocionales personalizables para empresas en Ecuador.',
   },
 };
@@ -36,7 +36,7 @@ export default function NosotrosPage() {
     "@type": "AboutPage",
     "@id": `${absoluteUrl('/nosotros/')}#webpage`,
     "url": absoluteUrl('/nosotros/'),
-    "name": 'Sobre PromoGimmicks',
+    "name": 'Sobre Promocionales J&J',
     "inLanguage": 'es-EC',
     "about": { "@id": ORGANIZATION_ID },
   };
@@ -51,9 +51,9 @@ export default function NosotrosPage() {
           <nav className="text-blue-200 text-sm mb-6" aria-label="Ruta de navegación">
             <Link href="/" className="hover:text-white py-2">Inicio</Link> <span>/</span> <span className="text-white">Nosotros</span>
           </nav>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Sobre PromoGimmicks</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Sobre Promocionales J&J</h1>
           <p className="text-xl text-blue-100 leading-relaxed">
-            PromoGimmicks ayuda a empresas en Ecuador a elegir y personalizar artículos promocionales con su logo:
+            Promocionales J&J ayuda a empresas en Ecuador a elegir y personalizar artículos promocionales con su logo:
             regalos corporativos, material para eventos y ferias, kits para colaboradores y campañas de marca.
           </p>
         </div>

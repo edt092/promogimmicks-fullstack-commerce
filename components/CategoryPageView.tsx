@@ -26,13 +26,13 @@ export function categoryMetadata(slug: string, page: number) {
   const info = categoryInfo(slug);
   const pages = categoryPageCount(slug);
   const suffix = page > 1 ? ` – Página ${page} de ${pages}` : '';
-  const title = `${info.title} en Ecuador${suffix} | PromoGimmicks`;
+  const title = `${info.title} en Ecuador${suffix} | Promocionales J&J`;
   const description = page > 1 ? `${info.description} Página ${page} de ${pages}.` : info.description;
   const url = absoluteUrl(categoryPagePath(slug, page));
   return {
     title,
     description,
-    openGraph: { title, description, type: 'website', url, siteName: 'PromoGimmicks', locale: 'es_EC' },
+    openGraph: { title, description, type: 'website', url, siteName: 'Promocionales J&J', locale: 'es_EC' },
     twitter: { card: 'summary', title, description },
     // Cada página de la serie es canónica de sí misma (lista productos distintos).
     alternates: { canonical: url },

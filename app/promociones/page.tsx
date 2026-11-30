@@ -6,17 +6,17 @@ import { offerProducts } from '@/lib/catalog';
 
 
 export const metadata = {
-  title: 'Promociones - Ofertas en Productos Promocionales | PromoGimmicks',
+  title: 'Promociones - Ofertas en Productos Promocionales | Promocionales J&J',
   description: 'Aprovecha nuestras promociones en productos publicitarios personalizados con tu logo. Los mejores precios en merchandising para empresas en Ecuador.',
   alternates: {
     canonical: `${SITE_URL}/promociones/`,
   },
   openGraph: {
-    title: 'Promociones - Ofertas en Productos Promocionales | PromoGimmicks',
+    title: 'Promociones - Ofertas en Productos Promocionales | Promocionales J&J',
     description: 'Los mejores precios en productos promocionales personalizados con tu logo.',
     type: 'website',
     url: `${SITE_URL}/promociones/`,
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
   },
 };

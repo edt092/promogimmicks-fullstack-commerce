@@ -7,7 +7,7 @@ import { SITE_URL } from '@/lib/site';
 
 
 export const metadata = {
-  title: 'Blog - PromoGimmicks | Consejos de Marketing y Productos Promocionales',
+  title: 'Blog - Promocionales J&J | Consejos de Marketing y Productos Promocionales',
   description: 'Descubre guías, consejos y tendencias sobre productos promocionales, merchandising y marketing. Aprende a impulsar tu marca con estrategias efectivas.',
   alternates: {
     canonical: `${SITE_URL}/blog/`,
@@ -32,7 +32,7 @@ export default function BlogPage() {
             {/* Badge */}
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full border border-white/20">
               <BookOpen size={16} />
-              <span className="text-sm md:text-base font-medium">Blog PromoGimmicks</span>
+              <span className="text-sm md:text-base font-medium">Blog Promocionales J&J</span>
             </div>
 
             {/* Título */}

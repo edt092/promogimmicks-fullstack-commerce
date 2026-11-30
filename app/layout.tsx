@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   // Sin canonical ni hreflang globales: cada ruta indexable declara su propio canonical.
   // (Antes el canonical raíz se heredaba en rutas sin metadata propia, incluida la 404,
   // y el hreflang presentaba homepage y hub Ecuador como versiones equivalentes.)
-  title: "Artículos Promocionales en Ecuador | PromoGimmicks",
+  title: "Artículos Promocionales en Ecuador | Promocionales J&J",
   description: "Catálogo de más de 2.000 artículos promocionales personalizados con tu logo para empresas en Ecuador: bolígrafos, tomatodos, mugs, mochilas y más. Cotiza por WhatsApp.",
 };
 

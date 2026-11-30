@@ -235,7 +235,7 @@ def main():
             fpath = os.path.join(dirpath, fn)
             with open(fpath, encoding='utf-8') as f:
                 html = f.read()
-            for href in re.findall(r'href="(https?://[^"]*promogimmicks\.com[^"]*)"', html):
+            for href in re.findall(r'href="(https?://[^"]+)"', html):
                 if any(href.startswith(h + '/') or href == h for h in SECONDARY_HOSTS):
                     bad_links.append((fpath, href, 'host secundario'))
             for href in re.findall(r'href="(/[^"]*)"', html):

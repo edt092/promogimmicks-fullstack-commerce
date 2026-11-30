@@ -16,7 +16,7 @@ Reglas (ver reports/seo-implementation-log.md):
   4. Afirmaciones sin evidencia por modelo en seo_description: "Mínimo N
      unidades", "Distribuidor oficial", "entrega/envío rápido", "inmediata".
   5. seo_title duplicados: se regeneran como "{nombre} Personalizado con Logo |
-     PromoGimmicks"; si el nombre también colisiona, se añade la referencia del
+     Promocionales J&J"; si el nombre también colisiona, se añade la referencia del
      proveedor (id de imagen o referencia_proveedor).
 
 Uso:
@@ -239,7 +239,7 @@ def main():
             base = f"{p['nombre']} Personalizado con Logo"
             if name_counts[p['nombre'].strip().lower()] > 1:
                 base = f"{p['nombre']} (Ref. {supplier_ref(p)}) Personalizado con Logo"
-            new = f'{base} | PromoGimmicks'
+            new = f'{base} | Promocionales J&J'
             record(p, 'seo_title', p['seo_title'], new)
             p['seo_title'] = new
 

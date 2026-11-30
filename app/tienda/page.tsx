@@ -18,7 +18,7 @@ const productsByCategory = productsData.reduce<Record<string, Product[]>>((acc, 
 }, {});
 
 export const metadata = {
-  title: 'Tienda - PromoGimmicks | Productos Promocionales',
+  title: 'Tienda - Promocionales J&J | Productos Promocionales',
   description: 'Explora nuestro catálogo completo de productos promocionales. Artículos de escritura, drinkware, tecnología, textil y más.',
   alternates: {
     canonical: `${SITE_URL}/tienda/`,

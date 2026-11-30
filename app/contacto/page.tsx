@@ -8,15 +8,15 @@ import { absoluteUrl, jsonLd, whatsappUrl, ORGANIZATION_ID, PHONE_DISPLAY, CONTA
 // Sin formulario: el componente ContactSection (Formspree) no se publica hasta que exista
 // una política de privacidad revisada por el propietario (reports/seo-business-inputs.md).
 export const metadata: Metadata = {
-  title: 'Contacto | PromoGimmicks Ecuador',
+  title: 'Contacto | Promocionales J&J Ecuador',
   description: 'Cotiza artículos promocionales personalizados por WhatsApp, teléfono o correo. Indica producto, cantidad, ciudad y fecha estimada de tu pedido.',
   alternates: { canonical: absoluteUrl('/contacto/') },
   openGraph: {
     type: 'website',
     url: absoluteUrl('/contacto/'),
-    siteName: 'PromoGimmicks',
+    siteName: 'Promocionales J&J',
     locale: 'es_EC',
-    title: 'Contacto | PromoGimmicks',
+    title: 'Contacto | Promocionales J&J',
     description: 'Cotiza artículos promocionales personalizados por WhatsApp, teléfono o correo.',
   },
 };
@@ -27,7 +27,7 @@ export default function ContactoPage() {
     "@type": "ContactPage",
     "@id": `${absoluteUrl('/contacto/')}#webpage`,
     "url": absoluteUrl('/contacto/'),
-    "name": 'Contacto PromoGimmicks',
+    "name": 'Contacto Promocionales J&J',
     "inLanguage": 'es-EC',
     "about": { "@id": ORGANIZATION_ID },
   };
@@ -82,7 +82,7 @@ export default function ContactoPage() {
 
           <p className="text-gray-700">
             ¿Aún no eliges producto? Explora el <Link href="/tienda/" className="text-blue-900 underline">catálogo completo</Link> o
-            conoce más <Link href="/nosotros/" className="text-blue-900 underline">sobre PromoGimmicks</Link>.
+            conoce más <Link href="/nosotros/" className="text-blue-900 underline">sobre Promocionales J&J</Link>.
           </p>
         </div>
       </section>

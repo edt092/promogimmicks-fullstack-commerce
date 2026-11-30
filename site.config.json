@@ -1,11 +1,19 @@
 {
-  "_comment": "Fuente única de identidad del sitio. La leen lib/site.ts (Next.js) y los scripts Python (redirects, validadores, auditoría GSC). Host decidido el 2026-10-10: www es el dominio primario servido por Netlify (raíz responde 301 -> www). Ver reports/seo-implementation-log.md.",
-  "siteUrl": "https://www.promogimmicks.com",
-  "secondaryHosts": ["https://promogimmicks.com", "http://promogimmicks.com", "http://www.promogimmicks.com"],
-  "siteName": "PromoGimmicks",
+  "_comment": "Fuente única de identidad del sitio. La leen lib/site.ts (Next.js) y los scripts Python (redirects, validadores, auditoría GSC). Rebrand 2026-11-27: la marca pasa a Promocionales J&J y el host canónico a www.promocionalesjj.com; el dominio anterior (promogimmicks.com) redirige 301 página a página vía public/_redirects.",
+  "siteUrl": "https://www.promocionalesjj.com",
+  "secondaryHosts": [
+    "https://promocionalesjj.com",
+    "http://promocionalesjj.com",
+    "http://www.promocionalesjj.com",
+    "https://www.promogimmicks.com",
+    "http://www.promogimmicks.com",
+    "https://promogimmicks.com",
+    "http://promogimmicks.com"
+  ],
+  "siteName": "Promocionales J&J",
   "whatsappNumber": "593998594123",
   "phoneDisplay": "+593 99 859 4123",
-  "email": "info@promogimmicks.com",
+  "email": "info@promocionalesjj.com",
   "locale": "es_EC",
   "language": "es-EC"
 }
